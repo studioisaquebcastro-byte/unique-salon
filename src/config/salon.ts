@@ -24,7 +24,7 @@ export interface GallerySlot {
 export const SALON_CONFIG = {
   brandName: 'Unique Salon',
   tagline: 'Cabeleireiro & Estética',
-  bioHeadline: 'Seu salão de beleza completo em Lisboa',
+  bioHeadline: 'O seu salão de beleza completo em Lisboa',
   instagramHandle: '@unique_salon11',
   instagramUrl: 'https://www.instagram.com/unique_salon11/',
   threadsUrl: 'https://www.threads.com/@unique_salon11',
@@ -69,11 +69,11 @@ export const COMBO_CAMPAIGN = {
     'Madeixas ou Moreno Iluminado personalizado',
     'Matização para o tom exato e brilho espelhado',
     'Tratamento nutritivo de proteção da fibra',
-    'Brushing / Escova com finalização impecável',
+    'Brushing com finalização impecável',
   ],
   note: 'Vagas limitadas por semana. Avaliação rápida pelo WhatsApp ou Instagram antes da marcação.',
   whatsappMessage:
-    'Olá Unique Salon! Vi o site e gostaria de agendar a Campanha Combo Especial (100€) de Madeixas / Moreno Iluminado.',
+    'Olá Unique Salon! Vi o site e gostaria de marcar a Campanha Combo Especial (100€) de Madeixas / Moreno Iluminado.',
 };
 
 export const SERVICES: ServiceItem[] = [
@@ -110,7 +110,7 @@ export const SERVICES: ServiceItem[] = [
     name: 'Mega Hair Ponto Americano em Madeixas',
     subtitle: 'Alongamento capilar natural',
     description:
-      'Mais volume, comprimento e movimento com acabamento discreto e resultado super natural, integrado à cor do seu cabelo.',
+      'Mais volume, comprimento e movimento com acabamento discreto e resultado muito natural, integrado na cor do seu cabelo.',
     highlight: 'Especialidade',
   },
   {
@@ -119,7 +119,7 @@ export const SERVICES: ServiceItem[] = [
     name: 'Matização, Tratamentos & Brushing',
     subtitle: 'Cuidado e finalização',
     description:
-      'Protocolos de reconstrução, nutrição profunda, matização de manutenção e escova/ondas para eventos ou dia a dia.',
+      'Protocolos de reconstrução, nutrição profunda, matização de manutenção e brushing ou ondas para eventos e dia a dia.',
   },
 
   // UNHAS
@@ -210,7 +210,7 @@ export const GALLERY_SLOTS: GallerySlot[] = [
     id: 'g4',
     category: 'Especialidade',
     title: 'Mega Hair Ponto Americano',
-    suggestion: 'Mais volume, comprimento e acabamento super natural',
+    suggestion: 'Mais volume, comprimento e acabamento muito natural',
     aspect: 'portrait',
     tone: 'gold',
     imageSrc: 'images/mega-hair.jpg',
@@ -241,7 +241,7 @@ export const TESTIMONIALS = [
     name: 'Mariana S.',
     service: 'Moreno Iluminado · Combo 100€',
     quote:
-      'Fiquei apaixonada pelo brilho e pela naturalidade das madeixas. O cabelo saiu super macio e o atendimento faz-nos sentir em casa.',
+      'Fiquei apaixonada pelo brilho e pela naturalidade das madeixas. O cabelo saiu muito macio e o atendimento faz-nos sentir em casa.',
   },
   {
     id: 't2',
@@ -255,13 +255,13 @@ export const TESTIMONIALS = [
     name: 'Inês C.',
     service: 'Unhas & Limpeza de Pele',
     quote:
-      'Adoro poder resolver cabelo, unhas e estética no mesmo sítio. Tudo impecável, limpo e super atento às novas tendências.',
+      'Adoro poder resolver cabelo, unhas e estética no mesmo sítio. Tudo impecável, limpo e muito atento às novas tendências.',
   },
 ];
 
 export const FAQ_ITEMS = [
   {
-    question: 'Como faço para agendar o meu horário?',
+    question: 'Como faço para fazer a minha marcação?',
     answer:
       'Pode marcar diretamente pelo botão de WhatsApp aqui no site ou enviar mensagem privada no Instagram @unique_salon11. Respondemos com os horários disponíveis no próprio dia.',
   },
@@ -273,11 +273,11 @@ export const FAQ_ITEMS = [
   {
     question: 'O Combo Especial de 100€ serve para qualquer cabelo?',
     answer:
-      'O combo inclui Madeixas ou Moreno Iluminado + Matização + Tratamento + Brushing/Escova. Envie uma foto atual do seu cabelo pelo WhatsApp ou DM para confirmarmos o diagnóstico ideal.',
+      'O combo inclui Madeixas ou Moreno Iluminado + Matização + Tratamento + Brushing. Envie uma fotografia atual do seu cabelo pelo WhatsApp ou DM para confirmarmos o diagnóstico ideal.',
   },
   {
     question: 'Posso combinar cabelo, unhas e estética na mesma visita?',
     answer:
-      'Sim! Somos um salão completo (Cabelo, Unhas e Estética). Ao agendar, indique os serviços desejados para reservarmos o seu bloco seguido com tranquilidade.',
+      'Sim! Somos um salão completo (Cabelo, Unhas e Estética). Ao marcar, indique os serviços pretendidos para reservarmos o seu bloco seguido com tranquilidade.',
   },
 ];

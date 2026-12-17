@@ -48,8 +48,8 @@ export const ServicesSection: React.FC = () => {
             <span className="italic text-[#9E7B38]">um só padrão</span>
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-[#645A54] sm:text-base">
-            Escolha a área que deseja cuidar e agende diretamente connosco pelo WhatsApp
-            ou Instagram.
+            Escolha a área de que pretende cuidar e faça a sua marcação diretamente
+            connosco pelo WhatsApp ou Instagram.
           </p>
         </div>
 
@@ -135,7 +135,7 @@ export const ServicesSection: React.FC = () => {
                     className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-[#231F1D] transition-colors group-hover:text-[#9E7B38]"
                   >
                     <MessageCircle className="h-3.5 w-3.5 text-[#C5A059]" />
-                    Agendar
+                    Marcar
                   </a>
                 </div>
               </article>

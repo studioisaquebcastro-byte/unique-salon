@@ -15,7 +15,7 @@ export const Navbar: React.FC = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const whatsappHref = getWhatsAppUrl(
-    'Olá Unique Salon! Gostaria de agendar um horário.'
+    'Olá Unique Salon! Gostaria de fazer uma marcação.'
   );
 
   return (
@@ -68,7 +68,7 @@ export const Navbar: React.FC = () => {
             className="inline-flex items-center gap-2 rounded-full bg-[#231F1D] px-5 py-2.5 text-xs font-medium uppercase tracking-[0.15em] text-[#FAF7F2] transition-all hover:bg-[#9E7B38]"
           >
             <MessageCircle className="h-3.5 w-3.5" />
-            Agendar
+            Marcar
           </a>
         </div>
 
@@ -107,7 +107,7 @@ export const Navbar: React.FC = () => {
               className="inline-flex items-center justify-center gap-2 rounded-full bg-[#231F1D] px-5 py-3 text-xs font-medium uppercase tracking-[0.16em] text-white"
             >
               <MessageCircle className="h-4 w-4" />
-              Agendar pelo WhatsApp
+              Marcar pelo WhatsApp
             </a>
             <a
               href={SALON_CONFIG.instagramUrl}

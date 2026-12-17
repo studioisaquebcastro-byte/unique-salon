@@ -22,7 +22,7 @@ export const LocationFaqFooter: React.FC<LocationFaqFooterProps> = ({
 }) => {
   const [openFaq, setOpenFaq] = useState<number | null>(0);
   const whatsappHref = getWhatsAppUrl(
-    'Olá Unique Salon! Vim pelo site e gostaria de agendar um horário.'
+    'Olá Unique Salon! Vim pelo site e gostaria de fazer uma marcação.'
   );
 
   return (
@@ -111,7 +111,7 @@ export const LocationFaqFooter: React.FC<LocationFaqFooterProps> = ({
 
                 <div className="mt-8 rounded-2xl bg-[#EAD8D2]/45 p-5">
                   <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#6E493F]">
-                    Agende o seu horário connosco
+                    Faça a sua marcação connosco
                   </p>
                   <p className="mt-1.5 text-xs leading-relaxed text-[#5C4E49]">
                     Escolha o canal que preferir — respondemos rapidamente para confirmar
@@ -257,11 +257,11 @@ export const LocationFaqFooter: React.FC<LocationFaqFooterProps> = ({
         href={whatsappHref}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Agendar pelo WhatsApp"
+        aria-label="Marcar pelo WhatsApp"
         className="fixed bottom-5 right-5 z-30 flex items-center gap-2 rounded-full bg-[#231F1D] px-4 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-[#FAF7F2] shadow-xl ring-1 ring-[#C5A059]/45 transition-all hover:-translate-y-0.5 hover:bg-[#9E7B38]"
       >
         <MessageCircle className="h-4 w-4 text-[#E6CC8C]" />
-        <span className="hidden sm:inline">Agendar</span>
+        <span className="hidden sm:inline">Marcar</span>
       </a>
     </>
   );

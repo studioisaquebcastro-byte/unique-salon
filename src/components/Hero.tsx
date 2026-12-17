@@ -5,7 +5,7 @@ import { SALON_CONFIG, getWhatsAppUrl } from '../config/salon';
 
 export const Hero: React.FC = () => {
   const whatsappHref = getWhatsAppUrl(
-    'Olá Unique Salon! Vim pelo site e gostaria de agendar um horário.'
+    'Olá Unique Salon! Vim pelo site e gostaria de fazer uma marcação.'
   );
 
   return (
@@ -29,7 +29,7 @@ export const Hero: React.FC = () => {
           </h1>
 
           <p className="mt-5 max-w-xl text-base leading-relaxed text-[#645A54] sm:text-lg">
-            Seu salão de beleza completo em Lisboa — especialista em{' '}
+            O seu salão de beleza completo em Lisboa — especialista em{' '}
             <strong className="font-medium text-[#231F1D]">
               Madeixas, Moreno Iluminado, Loiro Perfeito, Mega Hair, Unhas, Massagens, Depilação e Remoção a Laser de Tatuagens
             </strong>
@@ -45,7 +45,7 @@ export const Hero: React.FC = () => {
               className="inline-flex items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-[#231F1D] px-7 py-4 text-xs font-semibold uppercase tracking-[0.15em] text-[#FAF7F2] shadow-[0_14px_30px_-14px_rgba(35,31,29,0.55)] transition-all hover:-translate-y-0.5 hover:bg-[#9E7B38]"
             >
               <MessageCircle className="h-4 w-4 shrink-0" />
-              Agendar no WhatsApp
+              Marcar no WhatsApp
             </a>
             <a
               href={SALON_CONFIG.instagramUrl}

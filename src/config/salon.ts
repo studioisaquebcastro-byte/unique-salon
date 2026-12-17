@@ -154,10 +154,12 @@ export const SERVICES: ServiceItem[] = [
   {
     id: 'depilacao',
     category: 'estetica',
-    name: 'Depilação',
-    subtitle: 'Pele lisa e cuidada',
+    name: 'Depilação a Laser',
+    subtitle: 'Packs corpo completo',
     description:
-      'Serviço de depilação com técnica cuidadosa e higiénica para diferentes zonas do corpo, respeitando a sensibilidade da sua pele.',
+      'Depilação a laser segura e eficaz com packs de corpo completo: Mulher por 50€ e Homem por 75€, respeitando cada tipo de pele.',
+    highlight: 'Packs Laser',
+    priceLabel: 'Mulher 50€ · Homem 75€',
   },
   {
     id: 'remocao-laser-tatuagens',
@@ -167,6 +169,7 @@ export const SERVICES: ServiceItem[] = [
     description:
       'Remoção e clareamento progressivo de tatuagens com laser, mediante avaliação prévia para definir o protocolo e o número de sessões ideal.',
     highlight: 'Laser',
+    priceLabel: 'A partir de 50€',
   },
   {
     id: 'limpeza-pele',

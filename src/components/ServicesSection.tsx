@@ -24,7 +24,7 @@ const CATEGORIES: {
   {
     id: 'estetica',
     label: 'Estética',
-    tagline: 'Massagens, depilação, remoção a laser de tatuagens e limpeza de pele',
+    tagline: 'Massagens, depilação a laser, remoção de tatuagens e limpeza de pele',
     icon: Heart,
   },
 ];

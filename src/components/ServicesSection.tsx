@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Scissors, Sparkles, Heart, MessageCircle } from 'lucide-react';
 import { SERVICES, type ServiceCategory, getWhatsAppUrl } from '../config/salon';
+import { Reveal } from './Reveal';
 
 const CATEGORIES: {
   id: ServiceCategory;
@@ -39,7 +40,7 @@ export const ServicesSection: React.FC = () => {
       <div className="gold-hairline mx-auto mb-16 h-px max-w-5xl" />
 
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="mx-auto max-w-2xl text-center">
+        <Reveal className="mx-auto max-w-2xl text-center">
           <span className="text-xs font-semibold uppercase tracking-[0.26em] text-[#9E7B38]">
             Menu de Serviços
           </span>
@@ -51,7 +52,7 @@ export const ServicesSection: React.FC = () => {
             Escolha a área de que pretende cuidar e faça a sua marcação diretamente
             connosco pelo WhatsApp ou Instagram.
           </p>
-        </div>
+        </Reveal>
 
         {/* Tabs de Categorias */}
         <div
@@ -88,16 +89,14 @@ export const ServicesSection: React.FC = () => {
 
         {/* Grid de Serviços */}
         <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {filteredServices.map((service) => {
+          {filteredServices.map((service, idx) => {
             const bookUrl = getWhatsAppUrl(
               `Olá Unique Salon! Gostaria de saber disponibilidade e valores para: ${service.name}.`
             );
 
             return (
-              <article
-                key={service.id}
-                className="group flex flex-col justify-between rounded-2xl border border-[#C5A059]/25 bg-white/80 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#C5A059]/55 hover:shadow-[0_20px_45px_-25px_rgba(158,123,56,0.35)]"
-              >
+              <Reveal key={service.id} delay={idx * 70} className="h-full">
+                <article className="group flex h-full flex-col justify-between rounded-2xl border border-[#C5A059]/25 bg-white/80 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#C5A059]/55 hover:shadow-[0_20px_45px_-25px_rgba(158,123,56,0.35)]">
                 <div>
                   <div className="flex items-start justify-between gap-2">
                     <span className="text-[11px] font-medium uppercase tracking-[0.18em] text-[#9E7B38]">
@@ -139,6 +138,7 @@ export const ServicesSection: React.FC = () => {
                   </a>
                 </div>
               </article>
+              </Reveal>
             );
           })}
         </div>

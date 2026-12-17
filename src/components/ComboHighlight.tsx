@@ -1,6 +1,7 @@
 import React from 'react';
 import { Check, Sparkles, MessageCircle, Instagram } from 'lucide-react';
 import { COMBO_CAMPAIGN, SALON_CONFIG, getWhatsAppUrl } from '../config/salon';
+import { Reveal } from './Reveal';
 
 export const ComboHighlight: React.FC = () => {
   const comboWhatsApp = getWhatsAppUrl(COMBO_CAMPAIGN.whatsappMessage);
@@ -8,6 +9,7 @@ export const ComboHighlight: React.FC = () => {
   return (
     <section id="combo" className="py-12 sm:py-20">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <Reveal>
         <div className="relative overflow-hidden rounded-3xl border border-[#C5A059]/35 bg-gradient-to-br from-[#F4E6E1] via-[#EFE0D8] to-[#E9D3CA] p-7 shadow-[0_30px_70px_-35px_rgba(110,73,63,0.4)] sm:p-12 lg:p-14">
           {/* Brilho sutil */}
           <div className="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full bg-white/40 blur-3xl" />
@@ -80,6 +82,7 @@ export const ComboHighlight: React.FC = () => {
             </div>
           </div>
         </div>
+        </Reveal>
       </div>
     </section>
   );

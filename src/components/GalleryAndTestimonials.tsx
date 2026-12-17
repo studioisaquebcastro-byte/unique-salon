@@ -1,6 +1,7 @@
 import React from 'react';
 import { Instagram, Star, ArrowUpRight } from 'lucide-react';
 import { PhotoFrame } from './PhotoFrame';
+import { Reveal } from './Reveal';
 import { GALLERY_SLOTS, TESTIMONIALS, SALON_CONFIG } from '../config/salon';
 
 export const GalleryAndTestimonials: React.FC = () => {
@@ -8,7 +9,7 @@ export const GalleryAndTestimonials: React.FC = () => {
     <section id="galeria" className="py-16 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         {/* Cabeçalho Galeria */}
-        <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
+        <Reveal className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
           <div>
             <span className="text-xs font-semibold uppercase tracking-[0.26em] text-[#9E7B38]">
               Portfólio &amp; Ambiente
@@ -29,40 +30,39 @@ export const GalleryAndTestimonials: React.FC = () => {
             Ver Reels em {SALON_CONFIG.instagramHandle}
             <ArrowUpRight className="h-3.5 w-3.5" />
           </a>
-        </div>
+        </Reveal>
 
         {/* Grid Editorial de Placeholders Elegantes */}
         <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {GALLERY_SLOTS.map((slot) => (
-            <PhotoFrame
-              key={slot.id}
-              category={slot.category}
-              title={slot.title}
-              suggestion={slot.suggestion}
-              imageSrc={slot.imageSrc}
-              aspect="portrait"
-              tone={slot.tone}
-            />
+          {GALLERY_SLOTS.map((slot, idx) => (
+            <Reveal key={slot.id} delay={(idx % 3) * 90}>
+              <PhotoFrame
+                category={slot.category}
+                title={slot.title}
+                suggestion={slot.suggestion}
+                imageSrc={slot.imageSrc}
+                aspect="portrait"
+                tone={slot.tone}
+              />
+            </Reveal>
           ))}
         </div>
 
         {/* Feedbacks de Clientes */}
         <div className="mt-20">
-          <div className="mx-auto max-w-2xl text-center">
+          <Reveal className="mx-auto max-w-2xl text-center">
             <span className="text-xs font-semibold uppercase tracking-[0.26em] text-[#9E7B38]">
               Feedbacks
             </span>
             <h3 className="font-editorial mt-2 text-3xl font-medium text-[#231F1D] sm:text-4xl">
               O carinho de quem passa pelo Unique Salon
             </h3>
-          </div>
+          </Reveal>
 
           <div className="mt-10 grid gap-5 md:grid-cols-3">
-            {TESTIMONIALS.map((item) => (
-              <blockquote
-                key={item.id}
-                className="flex flex-col justify-between rounded-2xl border border-[#C5A059]/22 bg-white/80 p-6"
-              >
+            {TESTIMONIALS.map((item, idx) => (
+              <Reveal key={item.id} delay={idx * 90} className="h-full">
+                <blockquote className="flex h-full flex-col justify-between rounded-2xl border border-[#C5A059]/22 bg-white/80 p-6">
                 <div>
                   <div className="flex gap-1 text-[#C5A059]" aria-label="5 de 5 estrelas">
                     {Array.from({ length: 5 }).map((_, idx) => (
@@ -83,6 +83,7 @@ export const GalleryAndTestimonials: React.FC = () => {
                   </p>
                 </footer>
               </blockquote>
+              </Reveal>
             ))}
           </div>
         </div>

@@ -9,6 +9,7 @@ import {
   ArrowUpRight,
 } from 'lucide-react';
 import { BrandLogo } from './BrandLogo';
+import { Reveal } from './Reveal';
 import { FAQ_ITEMS, SALON_CONFIG, getWhatsAppUrl } from '../config/salon';
 
 interface LocationFaqFooterProps {
@@ -31,7 +32,7 @@ export const LocationFaqFooter: React.FC<LocationFaqFooterProps> = ({
       <section id="localizacao" className="bg-[#F3ECE2]/75 py-16 sm:py-24">
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-12">
-            <div className="lg:col-span-6">
+            <Reveal className="lg:col-span-6">
               <span className="text-xs font-semibold uppercase tracking-[0.26em] text-[#9E7B38]">
                 Onde Estamos
               </span>
@@ -85,10 +86,10 @@ export const LocationFaqFooter: React.FC<LocationFaqFooterProps> = ({
                   </div>
                 </div>
               </div>
-            </div>
+            </Reveal>
 
             {/* Cartão de Horários e Marcação */}
-            <div className="lg:col-span-6">
+            <Reveal delay={120} className="lg:col-span-6">
               <div className="h-full rounded-3xl border border-[#C5A059]/30 bg-[#FAF7F2] p-7 shadow-sm sm:p-9">
                 <div className="flex items-center gap-3">
                   <Clock className="h-5 w-5 text-[#9E7B38]" />
@@ -139,7 +140,7 @@ export const LocationFaqFooter: React.FC<LocationFaqFooterProps> = ({
                   </div>
                 </div>
               </div>
-            </div>
+            </Reveal>
           </div>
         </div>
       </section>
@@ -147,14 +148,14 @@ export const LocationFaqFooter: React.FC<LocationFaqFooterProps> = ({
       {/* FAQ */}
       <section id="faq" className="py-16 sm:py-24">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center">
+          <Reveal className="text-center">
             <span className="text-xs font-semibold uppercase tracking-[0.26em] text-[#9E7B38]">
               Perguntas Frequentes
             </span>
             <h2 className="font-editorial mt-2 text-3xl font-medium text-[#231F1D] sm:text-4xl">
               Tudo o que precisa saber antes da sua visita
             </h2>
-          </div>
+          </Reveal>
 
           <div className="mt-10 space-y-3">
             {FAQ_ITEMS.map((item, idx) => {

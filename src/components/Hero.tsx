@@ -1,6 +1,7 @@
 import React from 'react';
 import { MapPin, Clock, Sparkles, MessageCircle, Instagram, ArrowUpRight } from 'lucide-react';
 import { PhotoFrame } from './PhotoFrame';
+import { AnimatedHeadline } from './AnimatedHeadline';
 import { SALON_CONFIG, getWhatsAppUrl } from '../config/salon';
 
 export const Hero: React.FC = () => {
@@ -17,18 +18,27 @@ export const Hero: React.FC = () => {
       <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:gap-10 lg:px-8">
         {/* Coluna de Texto */}
         <div className="lg:col-span-6">
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#C5A059]/35 bg-white/80 px-4 py-1.5 text-xs font-medium text-[#7D602B] shadow-sm">
+          <div
+            style={{ animationDelay: '40ms' }}
+            className="animate-hero-item inline-flex items-center gap-2 rounded-full border border-[#C5A059]/35 bg-white/80 px-4 py-1.5 text-xs font-medium text-[#7D602B] shadow-sm"
+          >
             <MapPin className="h-3.5 w-3.5 text-[#C5A059]" />
             <span>Lisboa · A 3 min do Metro da Alameda</span>
           </div>
 
-          <h1 className="font-editorial mt-6 text-4xl font-medium leading-[1.08] tracking-tight text-[#231F1D] sm:text-5xl lg:text-[3.75rem]">
-            A sua beleza,{' '}
-            <span className="gold-gradient-text italic">iluminada</span> com
-            cuidado único.
-          </h1>
+          <AnimatedHeadline
+            segments={[
+              { text: 'A sua beleza, ' },
+              { text: 'iluminada', highlight: true },
+              { text: ' com cuidado único.' },
+            ]}
+            className="font-editorial mt-6 text-4xl font-medium leading-[1.08] tracking-tight text-[#231F1D] sm:text-5xl lg:text-[3.75rem]"
+          />
 
-          <p className="mt-5 max-w-xl text-base leading-relaxed text-[#645A54] sm:text-lg">
+          <p
+            style={{ animationDelay: '520ms' }}
+            className="animate-hero-item mt-5 max-w-xl text-base leading-relaxed text-[#645A54] sm:text-lg"
+          >
             O seu salão de beleza completo em Lisboa — especialista em{' '}
             <strong className="font-medium text-[#231F1D]">
               Madeixas, Moreno Iluminado, Loiro Perfeito, Mega Hair, Unhas, Massagens, Depilação e Remoção a Laser de Tatuagens
@@ -37,7 +47,10 @@ export const Hero: React.FC = () => {
           </p>
 
           {/* CTAs Principais */}
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+          <div
+            style={{ animationDelay: '680ms' }}
+            className="animate-hero-item mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center"
+          >
             <a
               href={whatsappHref}
               target="_blank"
@@ -95,7 +108,10 @@ export const Hero: React.FC = () => {
         </div>
 
         {/* Coluna Visual Editorial */}
-        <div className="relative lg:col-span-6">
+        <div
+          style={{ animationDelay: '280ms' }}
+          className="animate-hero-item relative lg:col-span-6"
+        >
           <div className="relative mx-auto max-w-md lg:max-w-none">
             <PhotoFrame
               category="Destaque · @unique_salon11"

@@ -23,7 +23,7 @@ const CATEGORIES: {
   {
     id: 'estetica',
     label: 'Estética',
-    tagline: 'Massagem linfática e limpeza de pele',
+    tagline: 'Massagens, depilação, remoção a laser de tatuagens e limpeza de pele',
     icon: Heart,
   },
 ];

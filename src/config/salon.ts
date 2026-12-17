@@ -143,13 +143,30 @@ export const SERVICES: ServiceItem[] = [
 
   // ESTÉTICA
   {
-    id: 'massagem-linfatica',
+    id: 'massagens',
     category: 'estetica',
-    name: 'Massagem Linfática',
+    name: 'Massagens (Relaxante & Linfática)',
     subtitle: 'Bem-estar e leveza corporal',
     description:
-      'Sessão terapêutica suave focada na redução de retenção de líquidos, alívio de inchaço e sensação imediata de relaxamento.',
+      'Sessões de massagem relaxante e drenagem linfática focadas no alívio de tensões, redução de retenção de líquidos e bem-estar imediato.',
     highlight: 'Bem-estar',
+  },
+  {
+    id: 'depilacao',
+    category: 'estetica',
+    name: 'Depilação',
+    subtitle: 'Pele lisa e cuidada',
+    description:
+      'Serviço de depilação com técnica cuidadosa e higiénica para diferentes zonas do corpo, respeitando a sensibilidade da sua pele.',
+  },
+  {
+    id: 'remocao-laser-tatuagens',
+    category: 'estetica',
+    name: 'Remoção a Laser de Tatuagens',
+    subtitle: 'Tecnologia laser especializada',
+    description:
+      'Remoção e clareamento progressivo de tatuagens com laser, mediante avaliação prévia para definir o protocolo e o número de sessões ideal.',
+    highlight: 'Laser',
   },
   {
     id: 'limpeza-pele',

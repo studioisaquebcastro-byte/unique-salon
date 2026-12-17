@@ -31,7 +31,7 @@ export const Hero: React.FC = () => {
           <p className="mt-5 max-w-xl text-base leading-relaxed text-[#645A54] sm:text-lg">
             Seu salão de beleza completo em Lisboa — especialista em{' '}
             <strong className="font-medium text-[#231F1D]">
-              Madeixas, Moreno Iluminado, Loiro Perfeito, Mega Hair, Unhas e Estética
+              Madeixas, Moreno Iluminado, Loiro Perfeito, Mega Hair, Unhas, Massagens, Depilação e Remoção a Laser de Tatuagens
             </strong>
             . Um espaço acolhedor pensado para realçar a sua autoestima em cada detalhe.
           </p>
